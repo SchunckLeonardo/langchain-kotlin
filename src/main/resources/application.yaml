@@ -5,3 +5,7 @@ spring:
 langchain:
   key: ${LANGCHAIN_KEY}
   model: ${LANGCHAIN_MODEL}
+
+tavily:
+  key: ${TAVILY_KEY}
+  baseUrl: ${TAVILY_BASE_URL}
